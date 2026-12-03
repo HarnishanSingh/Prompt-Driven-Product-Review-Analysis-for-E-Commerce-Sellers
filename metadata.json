@@ -1,0 +1,6 @@
+{
+  "name": "Axiom — E-Commerce Product Review Analyzer",
+  "description": "Batch-analyze e-commerce customer product reviews to extract recurring themes, sentiment, verbatim evidence, and actionable product improvements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
